@@ -1,0 +1,28 @@
+.bannr-card{
+    
+    min-height: 50vh;
+    padding: 0 5vh;
+    margin-bottom: 10vh !important;
+}
+.bannr-card:nth-child(even){
+    direction: rtl;
+}
+.bannr-card img{
+    border-radius: 25px;
+}
+
+.bannr-card p{
+    font-family: Public Sans;
+font-weight: 400;
+font-size: 24px;
+line-height: 35px;
+letter-spacing: -3%;
+color: white;
+}
+@media(max-width:500px){
+ 
+    .bannr-card p{
+        font-size: 20px;
+        line-height: 20px;
+    }
+}

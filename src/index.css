@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Cairo:wght@200..1000&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  transition: 0.5s;
+}
+:root {
+  --yellow: rgba(255, 212, 0, 1);
+  --black: rgba(0, 0, 0, 1);
+  --white: rgba(255, 255, 255, 1);
+  --gray:rgba(37, 37, 37, 1) !important;
+  --lightGray:rgba(56, 56, 56, 1) !important;
+
+
+}
+
+body{
+  background: var(--gray) !important;
+
+}
+a{
+  text-decoration: none !important;
+color: var(--white) !important;
+
+}
+button{
+  cursor: pointer;
+}
+.heading{
+  font-family: Bebas Neue;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 109px;
+  letter-spacing: -1%;
+  text-transform: lowercase;
+  color: var(--yellow);
+}
+.outline-button{
+  background-color: transparent ;
+  border: 1px solid rgba(255, 212, 0, 1);
+  border-radius: 3px;
+  color:var(--yellow) ;
+  padding: 1vh 3vh;
+  margin: 0.5vh;
+}
+.outline-button:hover{
+  background-color: var(--yellow);
+  color:var(--black) ;
+}
+.filled-button{
+  border-radius: 3px;
+  padding: 1vh 3vh;
+  background-color: var(--yellow);
+  color:var(--black) ;
+  border: 1px solid rgba(255, 212, 0, 1);
+}
+.filled-button:hover{
+  color:var(--yellow) ;
+  background-color: transparent ;
+
+}
+@media(max-width:500px){
+  .bannr-card h2{
+      font-size: 40px;
+      line-height: 60px;
+  }
+}

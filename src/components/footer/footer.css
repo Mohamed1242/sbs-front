@@ -1,0 +1,85 @@
+.main-footer{
+    background-color: var(--black);
+    min-height: 30vh;
+}
+.main-footer div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.main-footer h4{
+    font-family: Cairo;
+font-weight: 600;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+color: rgba(255, 212, 0, 1);
+
+}
+.main-footer div a{
+    font-family: Cairo;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+
+}
+.footer-social {
+    justify-content: center !important;
+}
+.footer-social h4{
+    font-family: Bebas Neue;
+font-weight: 400;
+font-size: 36px;
+/* line-height: 109px; */
+letter-spacing: 2%;
+text-align: center;
+text-transform: lowercase;
+
+}
+.footer-social svg{
+    color: white;
+    font-size: 30px;
+}
+.primary-footer{
+    background-color: var(--yellow);
+    min-height: 10vh;
+    padding: 0 8%;
+}
+.primary-footer p{
+    font-family: Cairo;
+font-weight: 400;
+font-size: 20px;
+margin: 0 !important;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.primary-footer a{
+    font-family: Cairo;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0%;
+color: black !important;
+}
+@media(max-width:990px){
+    .main-footer{
+        padding-top: 5vh;
+    }
+    .main-footer div{
+        margin-bottom: 5vh;
+    }
+    .primary-footer{
+        gap: 5vh;
+        padding-top: 2vh;
+        padding-bottom: 2vh;
+    }
+    .primary-footer div{
+        justify-content: center !important;
+    }
+}

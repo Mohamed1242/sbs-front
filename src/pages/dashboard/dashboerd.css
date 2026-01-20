@@ -1,0 +1,13 @@
+.dashboard-container{
+    color: white;
+}
+.dash-nav{
+    min-height: 10vh;
+    border-bottom: 1px solid #3e3d3d;
+    box-shadow: 260px -2px 20px 10px #383737a7;
+
+}
+
+.log-out{
+    cursor: pointer;
+}

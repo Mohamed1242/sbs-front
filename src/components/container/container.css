@@ -1,0 +1,42 @@
+.main-contanier{
+    padding: 10vh 0;
+    margin: 9vh 0;
+    background-color: var(--lightGray);
+    border-radius: 52px ;
+    min-height: 100vh;
+}
+.main-contanier h2{
+    font-family: Bebas Neue;
+font-weight: 400;
+font-size: 64px;
+line-height: 109px;
+letter-spacing: -1%;
+text-transform: lowercase;
+color: var(--yellow);
+text-align: center;
+}
+.container-social{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    height: 20vh;
+    justify-content: space-evenly;
+    position: relative;
+}
+.container-social::after{
+    content: "";
+    width: 90%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 3px;
+    top: 50%;
+    background-color: white;
+    position: absolute;
+}
+.container-social svg{
+    color: white;
+    font-size: 40px;
+    z-index: 5;
+    background-color: var(--lightGray);
+
+}

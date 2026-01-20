@@ -1,0 +1,58 @@
+.team-card{
+    background-color: rgba(217, 217, 217, 1);
+    border: 2px solid black;
+    border-radius: 55px;
+    min-height: 50vh;
+    padding: 2vh 5vh;
+    margin-bottom: 10vh !important;
+    
+}
+.team-card:nth-child(odd){
+    direction: rtl;
+}
+.team-card div{
+    min-height: 50vh;
+    gap: 5vh;
+    
+}
+.team-card h2{
+    text-align: left;
+    font-family: Bebas Neue;
+font-weight: 400;
+font-size: 40px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.image-container {
+    position: relative;
+}
+.image-container::after{
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 90%;
+    height: 95%;
+    border: 4px solid rgba(255, 212, 0, 1);
+    z-index: 5;
+    transform: translate(-50%,-50%);
+}
+.team-card p{
+color: black;
+text-align: left;
+width: 100%;
+font-family: Bebas Neue;
+font-weight: 400;
+font-size: 20px;
+line-height: 30px;
+letter-spacing: 0%;
+
+}
+@media(max-width:500px){
+ 
+    .team-card p{
+        font-size: 20px;
+        line-height: 20px;
+    }
+}

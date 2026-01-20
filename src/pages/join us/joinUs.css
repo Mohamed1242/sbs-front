@@ -1,0 +1,22 @@
+.joinUs-container{
+    gap: 10vh;
+    margin-bottom: 5vh;
+}
+.joinUs-container h1{
+    font-family: Anton;
+font-weight: 400;
+font-size: 80px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: var(--yellow);
+margin: 10vh 0;
+}
+.ticket-container{
+    display: flex;
+    justify-content: center;
+
+}
+.joinUs-container img{
+    height: 100%;
+}

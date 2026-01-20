@@ -1,0 +1,16 @@
+.side-bar {
+    min-height: 100vh;
+    border-right: 2px solid rgb(57, 56, 56);
+    box-shadow: -2px 15px 20px 10px #383737a7;
+    
+}
+.log-out{
+    cursor: pointer;
+    color: white;
+}
+a.active{
+    color: black !important;
+    padding: 10px  30px;
+    border-radius: 1rem;
+    background-color: yellow;
+}

@@ -1,0 +1,10 @@
+.committees-parent{
+    position: relative;
+}
+.add-committe-btn{
+    position: fixed;
+    bottom: 2vh;
+    right: 3vh;
+background-color: var(--yellow) !important;
+
+}

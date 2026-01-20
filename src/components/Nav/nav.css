@@ -1,0 +1,41 @@
+header{
+    background: rgba(0, 0, 0, 1);
+     height: 12vh;
+     overflow: hidden;
+}
+a{
+    font-size: 3vh;
+    font-weight: bold;
+}
+a:hover{
+    color: var(--yellow) !important;
+}
+.logo-container svg{
+    display: none;
+    font-size: 20px;
+}
+.visable{
+    height: 100vh !important;
+}
+@media(max-width:990px){
+    .responsive-container{
+        flex-direction: column !important;
+        padding-bottom: 5vh;
+    }
+    .links_container{
+        flex-direction: column !important;
+        gap: 10vh;
+        height: 50vh;
+        margin: 10vh 0;
+    }
+    .login-container{
+        justify-content: center !important;
+    }
+    .logo-container{
+        width: 100%;
+        justify-content: space-between;
+    }
+    .logo-container svg{
+        display: block;
+    }
+}
